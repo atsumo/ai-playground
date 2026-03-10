@@ -1,0 +1,16 @@
+{
+  "name": "ai-playground",
+  "version": "1.0.0",
+  "description": "Transformer LLM implementation from scratch in TypeScript",
+  "type": "module",
+  "scripts": {
+    "train": "tsx src/main.ts train",
+    "generate": "tsx src/main.ts generate",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "vitest": "^2.1.0",
+    "typescript": "^5.6.0"
+  }
+}
